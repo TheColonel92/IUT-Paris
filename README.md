@@ -7,7 +7,7 @@ Voici un exemple complet de **README.md** pour votre projet Streamlit, incluant 
 ***
 
 ## **README.md**
-```markdown
+
 # 📊 Visualisation du trafic annuel par station (RATP)
 
 ## 📝 Description
